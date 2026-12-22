@@ -1,0 +1,7 @@
+import math
+def evkl(x1, y1, x2, y2):
+    return math.sqrt((x1 - x2) ** 2 + (y1 - y2) ** 2)
+x1, y1 = map(float, input("введи координаты 1 точки (x y): ").split())
+x2, y2 = map(float, input("введи координаты 2 точки (x y): ").split())
+distanse = evkl(x1, y1, x2, y2)
+print(f"евклидово расстояние: {distanse:.2f}")
