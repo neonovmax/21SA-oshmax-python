@@ -1,0 +1,4 @@
+import math
+x = float(input("введите число x: "))
+result = math.floor(x) + math.ceil(x)
+print(result)
