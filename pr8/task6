@@ -1,0 +1,16 @@
+import random
+
+zag = random.randint(1, 10)
+zhiz = 3
+for i in range(zhiz):
+    dog = int(input("Введите число5"))
+    if dog == zag:
+        print("Угадали!")
+        break
+    elif i < zhiz - 1:
+        if dog < zag:
+            print("Неверно. Загаданное число больше.")
+        else:
+            print("Неверно. Загаданное число меньше.")
+else:
+    print(f"Попытки закончились. Было загадано число: {zag}")
