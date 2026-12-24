@@ -3,7 +3,7 @@ import random
 zag = random.randint(1, 10)
 zhiz = 3
 for i in range(zhiz):
-    dog = int(input("Введите число5"))
+    dog = int(input("Введите число: "))
     if dog == zag:
         print("Угадали!")
         break
